@@ -190,8 +190,39 @@ svg { max-width: 100%; }
 @keyframes sweep1 { 0%,100% { transform: rotate(-26deg); } 50% { transform: rotate(4deg); } }
 @keyframes sweep2 { 0%,100% { transform: rotate(26deg); } 50% { transform: rotate(-4deg); } }
 
-/* ---------- background song: YouTube player loaded but invisible ---------- */
-.mb-screen { position: fixed; left: 0; bottom: 0; width: 200px; height: 113px; opacity: 0; pointer-events: none; z-index: -1; overflow: hidden; }
+/* ---------- the front door gate (first tap starts the song) ---------- */
+body.gated { overflow: hidden; }
+.gate { position: fixed; inset: 0; z-index: 1000; cursor: pointer; perspective: 1400px; background: #2a1408; display: flex; align-items: center; justify-content: center; -webkit-tap-highlight-color: transparent; }
+.gate .door {
+  position: absolute; top: 0; bottom: 0; width: 50%; transform-origin: left center; transition: transform 1.3s cubic-bezier(.6,.05,.3,1);
+  background:
+    repeating-linear-gradient(90deg, rgba(0,0,0,.07) 0 2px, transparent 2px 9px),
+    linear-gradient(90deg, #6e3416, #8f4a1f 45%, #6a3114);
+  box-shadow: inset 0 0 0 10px #4a210b, inset 0 0 0 14px #b07a3c, inset 0 0 60px rgba(0,0,0,.45);
+  display: grid; grid-template-rows: 1fr 1fr; gap: 6%; padding: 9% 12%;
+}
+.gate .door.left { left: 0; }
+.gate .door.right { right: 0; transform-origin: right center; }
+.gate .panel { border: 6px solid #4a210b; box-shadow: inset 0 0 0 4px #b07a3c, inset 0 0 0 10px #5e2c10, inset 0 0 26px rgba(0,0,0,.4);
+  background: radial-gradient(circle at 50% 50%, #c9963f 0 6px, #7a4a14 7px 9px, transparent 10px) 50% 50% / 46px 46px; }
+.gate .ring { position: absolute; top: 50%; width: 34px; height: 34px; margin-top: -17px; border-radius: 50%; border: 5px solid #e2b04a; box-shadow: 0 0 0 2px #6b4c08, 2px 3px 4px rgba(0,0,0,.5); }
+.gate .door.left .ring { right: 16px; } .gate .door.right .ring { left: 16px; }
+.gate-toranam { position: absolute; top: 0; left: 0; right: 0; height: 62px; z-index: 3; background: url("assets/toranam.svg") repeat-x top left / 106px 62px; transition: opacity .6s; }
+.gate-sign {
+  position: relative; z-index: 4; display: flex; flex-direction: column; align-items: center; text-align: center;
+  background: #ffd23f; color: #5a0010; border: 4px solid #5a0010; box-shadow: 0 0 0 4px #ffd23f, 0 14px 30px rgba(0,0,0,.5);
+  padding: 14px 26px 12px; transform: rotate(-2deg); animation: gateNudge 1.6s ease-in-out infinite; transition: opacity .3s;
+}
+.gs-te { font-family: var(--te-display); font-size: clamp(2rem, 8vw, 3.4rem); line-height: 1.3; }
+.gs-en { font-family: var(--poster); letter-spacing: .1em; font-size: clamp(1rem, 3.6vw, 1.4rem); }
+.gs-small { font-family: var(--hand); font-weight: 700; font-size: 1rem; color: #8a1c1c; }
+@keyframes gateNudge { 0%,100% { transform: rotate(-2deg) scale(1); } 50% { transform: rotate(-2deg) scale(1.05); } }
+.gate-muggu { position: absolute; left: 0; right: 0; bottom: 0; height: 44px; z-index: 3; background: url("assets/muggu.svg") repeat-x bottom left / 80px 44px; transition: opacity .6s; }
+.gate.open { pointer-events: none; background: transparent; transition: background .8s .5s; }
+.gate.open .door.left { transform: rotateY(-100deg); }
+.gate.open .door.right { transform: rotateY(100deg); }
+.gate.open .gate-sign, .gate.open .gate-toranam, .gate.open .gate-muggu { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .gate .door { transition-duration: .01s; } }
 
 /* ---------- doodle people ---------- */
 .slot { position: relative; width: clamp(60px, 10.5vw, 132px); flex: none; cursor: pointer; }

@@ -6,10 +6,11 @@
 const ARRIVAL = new Date("2027-01-13T06:00:00+05:30"); // countdown target (IST)
 const BONKER = "revanth";                             // who swings the sugarcane
 
-// Background song (YouTube). SONG_BPM sets how fast the gang dances while it plays.
-const SONG_ID = "XN3_xZLNQI8";
+// Background song: an audio file served with the site (no YouTube, no ads).
+// Drop the song in as assets/song.mp3. Until it exists, a built-in dappu beat plays instead.
+const SONG_FILE = "assets/song.mp3";
 const SONG_START = 0;   // seconds to skip at the start, if the song has a long intro
-const SONG_BPM = 140;
+const SONG_BPM = 140;   // how fast the gang dances while it plays
 
 const FRIENDS = [
   {
@@ -270,7 +271,7 @@ const Sound = {
     g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(0.09, t + 0.05); g.gain.setValueAtTime(0.09, t + 1.9); g.gain.exponentialRampToValueAtTime(0.001, t + 2.05);
     o.connect(g).connect(this.master); o.start(t); o.stop(t + 2.1);
   },
-  // fallback beat, used only if the YouTube song cannot play
+  // fallback beat, used only if assets/song.mp3 is missing or cannot play
   startBeat() {
     if (!this.init() || this.beatTimer) return;
     const step = 60 / SONG_BPM / 4, D = new Set([0, 3, 6, 8, 11, 14]), T = new Set([2, 4, 7, 10, 12, 15]);
@@ -285,70 +286,31 @@ const Sound = {
   stopBeat() { clearInterval(this.beatTimer); this.beatTimer = null; },
 };
 
-/* ======================= THE SONG (YouTube embed) ======================= */
+/* ======================= THE SONG (local audio file) ======================= */
 
 let partyOn = false, petalTimer = null, shoutTimer = null;
 
 const Song = {
-  player: null, ready: false, failed: false, wantPlay: true, mutedAuto: false, userStopped: false,
+  el: null, missing: false, userStopped: false,
   load() {
-    window.onYouTubeIframeAPIReady = () => {
-      this.player = new YT.Player("ytPlayer", {
-        width: 200, height: 113, videoId: SONG_ID,
-        playerVars: { playsinline: 1, rel: 0, loop: 1, playlist: SONG_ID, start: SONG_START, modestbranding: 1 },
-        events: {
-          onReady: () => { this.ready = true; if (this.wantPlay) this.autoStart(); },
-          onStateChange: (e) => {
-            if (e.data === YT.PlayerState.PLAYING) setParty(true);
-            if (e.data === YT.PlayerState.PAUSED || e.data === YT.PlayerState.ENDED) setParty(false);
-          },
-          onError: () => { this.failed = true; startFallback(); },
-        },
-      });
-    };
-    const s = document.createElement("script");
-    s.src = "https://www.youtube.com/iframe_api";
-    s.onerror = () => { this.failed = true; };
-    document.head.appendChild(s);
+    const el = (this.el = new Audio());
+    el.loop = true; el.preload = "auto"; el.setAttribute("playsinline", "");
+    el.addEventListener("playing", () => setParty(true));
+    el.addEventListener("error", () => { this.missing = true; if (partyOn || this.wanted) startFallback(); });
+    el.src = SONG_FILE;
+    if (SONG_START) el.addEventListener("loadedmetadata", () => { el.currentTime = SONG_START; }, { once: true });
   },
+  // must be called from a tap: phones only allow sound after the visitor touches the page
   play() {
-    if (this.failed) return startFallback();
-    if (!this.ready) { this.wantPlay = true; return; }
-    if (!Sound.on) this.player.mute(); else this.player.unMute();
-    this.player.playVideo();
+    this.wanted = true;
+    Sound.init();
+    if (this.missing) return startFallback();
+    this.el.muted = !Sound.on;
+    const p = this.el.play();
+    if (p) p.catch(() => startFallback());
   },
-  pause() { if (this.ready && !this.failed) this.player.pauseVideo(); },
-  // plays by default. Browsers that block sound until the first tap get a muted start (the gang still dances),
-  // and the first tap anywhere turns the sound on.
-  autoStart() {
-    if (this.userStopped) return;
-    this.play();
-    setTimeout(() => {
-      if (this.userStopped || this.failed) return;
-      const st = this.player.getPlayerState();
-      if (st === YT.PlayerState.PLAYING && !this.player.isMuted()) return;
-      this.mutedAuto = true;
-      this.player.mute(); this.player.playVideo();
-      updateSign();
-    }, 2200);
-  },
-  unmuteAuto() {
-    this.mutedAuto = false;
-    if (Sound.on) this.player.unMute();
-    if (this.player.getPlayerState() !== YT.PlayerState.PLAYING) this.player.playVideo();
-    updateSign();
-  },
+  pause() { this.wanted = false; this.el.pause(); Sound.stopBeat(); },
 };
-
-function firstTap(e) {
-  if (e.target.closest && e.target.closest("#partyBtn, #soundToggle")) return; // those buttons handle themselves
-  Sound.init();
-  if (Song.mutedAuto) Song.unmuteAuto();
-  else if (!partyOn && !Song.userStopped) Song.play();
-  else if (!Song.ready && !Song.failed) return; // player still loading: keep listening
-  ["pointerdown", "keydown", "touchstart"].forEach((t) => removeEventListener(t, firstTap, true));
-}
-["pointerdown", "keydown", "touchstart"].forEach((t) => addEventListener(t, firstTap, true));
 
 function startFallback() { Sound.startBeat(); setParty(true); }
 
@@ -357,8 +319,7 @@ function setSound(on) {
   Sound.on = on;
   soundBtn.textContent = on ? "sound on" : "sound off";
   soundBtn.setAttribute("aria-pressed", String(on));
-  if (on) Song.mutedAuto = false;
-  if (Song.ready && !Song.failed) on ? Song.player.unMute() : Song.player.mute();
+  if (Song.el) Song.el.muted = !on;
   updateSign();
 }
 soundBtn.addEventListener("click", () => setSound(!Sound.on));
@@ -585,13 +546,12 @@ function setParty(on) {
   }
 }
 function updateSign() {
-  $("#partyBtn span").textContent = partyOn ? (Song.mutedAuto ? "SOUND ON" : "STOP SONG") : "TEENMAAR";
-  $("#partyBtn small").textContent = partyOn ? (Song.mutedAuto ? "browser muted us, tap here" : "breathe, gang") : "press to play the song";
+  $("#partyBtn span").textContent = partyOn ? "STOP SONG" : "TEENMAAR";
+  $("#partyBtn small").textContent = partyOn ? "breathe, gang" : "press to play the song";
 }
 function toggleSong() {
   Sound.init();
-  if (Song.mutedAuto) return Song.unmuteAuto();
-  if (partyOn) { Song.userStopped = true; Song.pause(); Sound.stopBeat(); setParty(false); }
+  if (partyOn) { Song.userStopped = true; Song.pause(); setParty(false); }
   else { Song.userStopped = false; Song.play(); }
 }
 
@@ -970,6 +930,19 @@ buildFood();
 buildRules();
 buildMissing();
 Song.load();
+
+const gate = $("#gate");
+document.body.classList.add("gated");
+function openGate() {
+  if (gate.classList.contains("open")) return;
+  Song.play();
+  Sound.crow();
+  gate.classList.add("open");
+  document.body.classList.remove("gated");
+  setTimeout(() => gate.remove(), 1600);
+}
+gate.addEventListener("click", openGate);
+addEventListener("keydown", (e) => { if (gate.isConnected && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openGate(); } });
 
 drawRopes();
 addEventListener("resize", drawRopes);

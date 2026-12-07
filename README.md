@@ -10,7 +10,7 @@ Plain HTML, CSS and JavaScript. No build step, no dependencies.
 | Section | What it does |
 | --- | --- |
 | Flex banner hero | Village welcome flexi with the gang's photos, tied between coconut trees over a real Konaseema sunrise, countdown to arrival, doodle gang dancing on a wooden stage |
-| TEENMAAR sign | The gang anthem (YouTube, hidden) starts on its own and the gang dances with spotlights and marigold petals. If the browser blocks sound it starts muted and the first tap anywhere turns sound on. The sign stops and restarts it |
+| Front door + TEENMAAR sign | The site opens on a wooden front door. One tap opens it and starts the song (`assets/song.mp3`, no YouTube, no ads) with sound, because phones only allow sound after a tap. The gang dances with spotlights and marigold petals. The sign stops and restarts it. Without the mp3 a built-in dappu beat plays |
 | CHERAKU DEBBA sign | Revanth walks down the line and bonks everyone with a sugarcane (also happens on its own every ~25 s) |
 | Guest list | A fan banner for each friend that makes a filmy grand entry as you scroll to it (smoke, flash, stamp, "once more!" replays it), plus their doodle and scribbled roasts |
 | Rajamahendravaram station | LED arrivals board: trains for everyone, overnight bus for Surendra, final stop Yanam |
@@ -24,7 +24,7 @@ Plain HTML, CSS and JavaScript. No build step, no dependencies.
 
 Everything editable is at the top of `app.js` in the `DATA` block:
 names, roasts, itinerary, food, rules, the arrival date, who swings the sugarcane (`BONKER`),
-and the song (`SONG_ID`, `SONG_START` to skip an intro, `SONG_BPM` for dance speed).
+and the song (`SONG_FILE`, `SONG_START` to skip an intro, `SONG_BPM` for dance speed). To change the song, replace `assets/song.mp3`.
 
 Faces live in `assets/faces/*.webp` (background removed, 420 px tall). Konaseema photos used as backgrounds live in `assets/bg/`.
 
@@ -34,7 +34,7 @@ Faces live in `assets/faces/*.webp` (background removed, 420 px tall). Konaseema
 python3 -m http.server 5173
 ```
 
-Then open http://localhost:5173. (The YouTube song needs the page to be served over http, not opened as a file.)
+Then open http://localhost:5173. (Serve it over http rather than opening the file directly, so the song and fonts load.)
 
 ## Deploy on Netlify (easiest)
 

@@ -21,6 +21,19 @@
 </head>
 <body>
 
+<!-- the front door: the first tap opens it and starts the song (phones only allow sound after a tap) -->
+<div class="gate" id="gate" role="button" tabindex="0" aria-label="Open the door and start the song">
+  <div class="gate-toranam" aria-hidden="true"></div>
+  <div class="door left" aria-hidden="true"><span class="panel"></span><span class="panel"></span><span class="ring"></span></div>
+  <div class="door right" aria-hidden="true"><span class="panel"></span><span class="panel"></span><span class="ring"></span></div>
+  <div class="gate-sign">
+    <span class="gs-te">తలుపు తీయండి!</span>
+    <span class="gs-en">TAP TO OPEN THE DOOR</span>
+    <span class="gs-small">sound on, Teenmaar ready</span>
+  </div>
+  <div class="gate-muggu" aria-hidden="true"></div>
+</div>
+
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <filter id="sticker" x="-15%" y="-15%" width="130%" height="130%">
@@ -342,8 +355,6 @@
   <p>See you on the 13th. Bring an empty stomach and a full power bank.</p>
 </footer>
 
-<!-- background song: YouTube player kept loaded but invisible -->
-<div class="mb-screen" aria-hidden="true"><div id="ytPlayer"></div></div>
 
 <div class="petals" id="petals" aria-hidden="true"></div>
 <script src="app.js"></script>
