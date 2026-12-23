@@ -7,18 +7,21 @@ Plain HTML, CSS and JavaScript. No build step, no dependencies.
 
 ## What's inside
 
+The page is one walk through a village house on Sankranti morning. Painted red-ochre borders with white muggu join every section.
+
 | Section | What it does |
 | --- | --- |
-| Flex banner hero | Village welcome flexi with the gang's photos, tied between coconut trees over a real Konaseema sunrise, countdown to arrival, doodle gang dancing on a wooden stage |
-| Front door + TEENMAAR sign | The site opens on a wooden front door. One tap opens it and starts the song (`assets/song.mp3`, no YouTube, no ads) with sound, because phones only allow sound after a tap. The gang dances with spotlights and marigold petals. The sign stops and restarts it. Without the mp3 a built-in dappu beat plays |
-| CHERAKU DEBBA sign | Revanth walks down the line and bonks everyone with a sugarcane (also happens on its own every ~25 s) |
-| Guest list | A fan banner for each friend that makes a filmy grand entry as you scroll to it (smoke, flash, stamp, "once more!" replays it), plus their doodle and scribbled roasts |
+| Front door | Carved teak door with a turmeric threshold, mango-leaf toranam and a muggu that draws itself. One tap opens it and starts the song (`assets/song.mp3`), because phones only allow sound after a tap |
+| Courtyard | Welcome cloth with the gang's photos over a real Konaseema sunrise, a boiling pongal pot that counts down the days, gangireddu, and the doodle gang dancing on the porch |
+| Teenmaar / Cheraku Debba buttons | Stop or restart the song. Send Revanth down the line to bonk everyone with a sugarcane (also happens on its own every 25 s) |
+| Guest list | Each friend arrives on a prabha (the decorated arch carried on Kanuma) with their own dialogues. "Once more!" replays the entry |
 | Rajamahendravaram station | LED arrivals board: trains for everyone, overnight bus for Surendra, final stop Yanam |
-| Konaseema Vaartha | Newspaper warning: skip the trip and Ammamma files a missing complaint. Pick a suspect to print their MISSING ad (with siren) |
-| Day-wise plan | Palm leaf manuscript (thaalapatram) between wooden covers over a foggy coconut grove: 13 to 17 Jan |
-| Kodi pandem | Pick two friends, they turn into roosters and fight. Chalk scoreboard is saved in the browser |
-| Banana leaf | Tap pindi vantalu to eat them, watch the nap-o-meter |
-| Notice + Pelli eppudu | House rules, excuse generator for nosy aunties, packing checklist |
+| Day-wise plan | Palm leaf manuscript (thaalapatram) with etched drawings: 13 to 17 Jan |
+| Kodi pandem | Pick two friends, they turn into roosters and fight. The slate score is saved in the browser |
+| Banana leaf | Tap pindi vantalu to eat them, watch the nap-o-meter. The leaf stands upright on phones |
+| House wall | Rules painted on the wall, Pakkinti Aunty at her window with an excuse generator, packing list on a school slate |
+| Konaseema Vaartha | Newspaper on the charpai: skip the trip and Ammamma files a missing complaint. Pick a suspect to print their ad (with siren) |
+| Farewell | Bhogi fire, Haridasu, gobbemma and the last muggu |
 
 ## Edit the content
 
@@ -26,7 +29,9 @@ Everything editable is at the top of `app.js` in the `DATA` block:
 names, roasts, itinerary, food, rules, the arrival date, who swings the sugarcane (`BONKER`),
 and the song (`SONG_FILE`, `SONG_START` to skip an intro, `SONG_BPM` for dance speed). To change the song, replace `assets/song.mp3`.
 
-Faces live in `assets/faces/*.webp` (background removed, 420 px tall). Konaseema photos used as backgrounds live in `assets/bg/`.
+Faces live in `assets/faces/*.webp` (background removed, 420 px tall). Konaseema photos used as backgrounds live in `assets/bg/`. All the drawings (door, prabha, pot, bull and so on) are SVG files in `assets/art/`.
+
+When you change `styles.css` or `app.js`, raise the `?v=` number on their links in `index.html` so phones do not keep the old copy.
 
 ## Run locally
 
@@ -52,7 +57,6 @@ pick the repo, leave the build command empty and the publish directory as `.` (a
 
 ## After deploying
 
-Change the `og:image` tag in `index.html` to the full URL, e.g.
-`https://your-site.netlify.app/assets/og-image.jpg`, so WhatsApp shows the gang's faces in the link preview.
+If you move the site to another address, update the `og:url` and `og:image` tags in `index.html` so WhatsApp still shows the link preview.
 
 Heads up: the site shows your friends' photos to anyone with the link, so check they're fine with that before sharing widely.

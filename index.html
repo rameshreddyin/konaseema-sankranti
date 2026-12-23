@@ -5,33 +5,44 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>కోనసీమకు స్వాగతం | Sankranti 2027, Gang Edition</title>
   <meta name="description" content="Revanth, Pradeep, Jagadish, Surendra and Vasanth Kala land in Konaseema on 13 January for Sankranti." />
-  <meta name="theme-color" content="#ffb000" />
+  <meta name="theme-color" content="#8a2c18" />
   <meta property="og:title" content="కోనసీమకు స్వాగతం! Sankranti 2027, Gang Edition" />
   <meta property="og:description" content="5 friends. 4 cities. 1 Konaseema village frying ariselu since last week. Landing 13 January." />
   <meta property="og:type" content="website" />
-  <!-- After deploying, change this to the full URL, e.g. https://your-site.netlify.app/assets/og-image.jpg -->
   <meta property="og:url" content="https://rameshreddyin.github.io/konaseema-sankranti/" />
   <meta property="og:image" content="https://rameshreddyin.github.io/konaseema-sankranti/assets/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 6 L88 46 L50 94 L12 46Z' fill='%23ff4f8b' stroke='%232b1b12' stroke-width='6'/><path d='M50 6 L88 46 L50 46Z' fill='%23ffd23f' stroke='%232b1b12' stroke-width='4'/></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Baloo+Tammudu+2:wght@500;700;800&family=Kalam:wght@400;700&family=Permanent+Marker&family=Ravi+Prakash&family=Special+Elite&family=VT323&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Tammudu+2:wght@500;600;700;800&family=Kalam:wght@700&family=Timmana&family=VT323&family=Yatra+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
 
 <!-- the front door: the first tap opens it and starts the song (phones only allow sound after a tap) -->
 <div class="gate" id="gate" role="button" tabindex="0" aria-label="Open the door and start the song">
-  <div class="gate-toranam" aria-hidden="true"></div>
-  <div class="door left" aria-hidden="true"><span class="panel"></span><span class="panel"></span><span class="ring"></span></div>
-  <div class="door right" aria-hidden="true"><span class="panel"></span><span class="panel"></span><span class="ring"></span></div>
-  <div class="gate-sign">
-    <span class="gs-te">తలుపు తీయండి!</span>
-    <span class="gs-en">TAP TO OPEN THE DOOR</span>
-    <span class="gs-small">sound on, Teenmaar ready</span>
+  <div class="g-scene" aria-hidden="true">
+    <div class="g-floor"><div class="muggu" data-muggu></div></div>
+    <div class="g-plinth"></div>
+    <div class="g-roof"></div>
+    <img class="g-banana l" src="assets/art/banana.svg" alt=""><img class="g-banana r" src="assets/art/banana.svg" alt="">
+    <span class="g-word l">శుభం</span><span class="g-word r">లాభం</span>
+    <div class="doorway">
+      <div class="g-view"></div>
+      <div class="door left"><i class="knock"></i></div>
+      <div class="door right"><i class="knock"></i></div>
+      <div class="g-frame"></div>
+      <div class="g-toranam"></div>
+      <div class="g-sill"></div>
+    </div>
+    <img class="g-gobbi l" src="assets/art/gobbemma.svg" alt=""><img class="g-gobbi r" src="assets/art/gobbemma.svg" alt="">
   </div>
-  <div class="gate-muggu" aria-hidden="true"></div>
+  <div class="gate-sign">
+    <span class="gs-te">తలుపు తట్టండి</span>
+    <span class="gs-en">Tap to open the door</span>
+    <span class="gs-small">sound on, Teenmaar is ready</span>
+  </div>
 </div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -49,10 +60,6 @@
       <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3"/>
       <feDisplacementMap in="SourceGraphic" scale="3.2"/>
     </filter>
-    <filter id="pen" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="8"/>
-      <feDisplacementMap in="SourceGraphic" scale="2.5"/>
-    </filter>
     <pattern id="pat-stripe" width="9" height="9" patternUnits="userSpaceOnUse">
       <rect width="9" height="9" fill="#27305c"/>
       <line x1="3" y1="0" x2="3" y2="9" stroke="#c9d2ff" stroke-width="1.3"/>
@@ -62,25 +69,6 @@
       <rect width="8" height="16" fill="#3b6fd8" opacity=".55"/>
       <rect width="16" height="8" fill="#3b6fd8" opacity=".35"/>
     </pattern>
-    <pattern id="paddy" width="26" height="22" patternUnits="userSpaceOnUse">
-      <path d="M6 20 L4 8 M9 20 L11 6 M13 20 L18 9" stroke="#4f8a2b" stroke-width="2" fill="none" stroke-linecap="round"/>
-    </pattern>
-    <symbol id="palm" viewBox="0 0 200 420" overflow="visible">
-      <path d="M96 420 Q84 260 118 96" fill="none" stroke="var(--trunk,#7a5230)" stroke-width="16" stroke-linecap="round"/>
-      <path d="M96 420 Q84 260 118 96" fill="none" stroke="var(--ring,rgba(0,0,0,.22))" stroke-width="16" stroke-dasharray="3 12"/>
-      <g fill="var(--frond,#2e7d32)" stroke="var(--frondline,#1b4d22)" stroke-width="2.5" stroke-linejoin="round">
-        <path d="M118 96 Q90 100 58 165 Q100 115 120 102Z"/>
-        <path d="M118 96 Q150 110 178 168 Q140 120 118 102Z"/>
-        <path d="M118 96 Q170 60 208 112 Q165 85 118 100Z"/>
-        <path d="M118 96 Q150 38 198 40 Q150 60 120 100Z"/>
-        <path d="M118 96 Q110 30 142 -2 Q125 50 122 98Z"/>
-        <path d="M118 96 Q80 30 38 30 Q90 55 114 100Z"/>
-        <path d="M118 96 Q60 60 12 112 Q70 85 116 102Z"/>
-      </g>
-      <g fill="var(--nut,#6d4c1d)" stroke="var(--frondline,#1b4d22)" stroke-width="1.5">
-        <circle cx="111" cy="107" r="8"/><circle cx="127" cy="108" r="8"/><circle cx="119" cy="117" r="8"/>
-      </g>
-    </symbol>
     <symbol id="kite" viewBox="0 0 80 150" overflow="visible">
       <path d="M40 4 L72 44 L40 92 L8 44Z" fill="var(--k1,#ff4f8b)" stroke="#2b1b12" stroke-width="3.5" stroke-linejoin="round"/>
       <path d="M40 4 L40 92 M8 44 L72 44" stroke="#2b1b12" stroke-width="2.2"/>
@@ -91,112 +79,60 @@
   </defs>
 </svg>
 
-<button class="sound-toggle" id="soundToggle" aria-pressed="false" title="Sound on or off">sound off</button>
+<button class="sound-toggle" id="soundToggle" aria-pressed="true" aria-label="Sound">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path class="waves" d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="off" d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+  <span>Sound on</span>
+</button>
 
-<!-- ================= HERO: a flex banner tied between two coconut trees ================= -->
+<!-- ================= HERO: the courtyard at sunrise ================= -->
 <header id="welcome" class="scene">
   <div class="toranam" aria-hidden="true"></div>
-
-  <div class="sun-wrap" aria-hidden="true">
-    <svg class="sun" viewBox="0 0 200 200">
-      <g class="rays" stroke="#f08c00" stroke-width="7" stroke-linecap="round">
-        <line x1="100" y1="6" x2="100" y2="30"/><line x1="100" y1="170" x2="100" y2="194"/>
-        <line x1="6" y1="100" x2="30" y2="100"/><line x1="170" y1="100" x2="194" y2="100"/>
-        <line x1="34" y1="34" x2="51" y2="51"/><line x1="149" y1="149" x2="166" y2="166"/>
-        <line x1="34" y1="166" x2="51" y2="149"/><line x1="149" y1="51" x2="166" y2="34"/>
-      </g>
-      <circle cx="100" cy="100" r="58" fill="#ffd23f" stroke="#2b1b12" stroke-width="5"/>
-      <path d="M58 88 Q100 78 142 88" stroke="#2b1b12" stroke-width="5" fill="none"/>
-      <rect x="62" y="86" width="32" height="20" rx="9" fill="#2b1b12"/>
-      <rect x="106" y="86" width="32" height="20" rx="9" fill="#2b1b12"/>
-      <path d="M78 122 Q100 142 122 122" stroke="#2b1b12" stroke-width="5" fill="none" stroke-linecap="round"/>
-    </svg>
-    <div class="sun-bubble">Moving into Makara rasi today. Housewarming, everyone!</div>
-  </div>
-
   <div class="kites" aria-hidden="true">
-    <div class="kite k1"><svg viewBox="0 0 80 150"><use href="#kite"/></svg><span class="string"></span></div>
-    <div class="kite k2" style="--k1:#2ec4b6;--k2:#ff9f1c"><svg viewBox="0 0 80 150"><use href="#kite"/></svg><span class="string"></span></div>
-    <div class="kite k3" style="--k1:#7b2cbf;--k2:#ff4f8b"><svg viewBox="0 0 80 150"><use href="#kite"/></svg><span class="string"></span></div>
+    <div class="kite k1"><svg viewBox="0 0 80 150"><use href="#kite"/></svg></div>
+    <div class="kite k2" style="--k1:#1f6b3a;--k2:#f2b01e"><svg viewBox="0 0 80 150"><use href="#kite"/></svg></div>
+    <div class="kite k3" style="--k1:#1f4e79;--k2:#f07a13"><svg viewBox="0 0 80 150"><use href="#kite"/></svg></div>
   </div>
-
-  <svg class="ground" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <g class="far-palms" style="--frond:#3f7d4f;--trunk:#3f7d4f;--frondline:#3f7d4f;--nut:#3f7d4f;--ring:transparent" opacity=".5"></g>
-    <path d="M0 120 Q360 100 720 124 T1440 112 L1440 190 Q1080 204 720 182 T0 192Z" fill="#2a9d9b"/>
-    <g stroke="#bff3ee" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8">
-      <path class="wave" d="M120 150 q14 -8 28 0 t28 0"/><path class="wave w2" d="M560 160 q14 -8 28 0 t28 0"/>
-      <path class="wave" d="M980 146 q14 -8 28 0 t28 0"/><path class="wave w2" d="M1260 162 q14 -8 28 0 t28 0"/>
-    </g>
-    <g class="boat">
-      <path d="M0 0 L70 0 L58 16 L12 16Z" fill="#8d5524" stroke="#2b1b12" stroke-width="3" stroke-linejoin="round"/>
-      <path d="M34 -2 L34 -52 L62 -6Z" fill="#fff8ec" stroke="#2b1b12" stroke-width="3" stroke-linejoin="round"/>
-    </g>
-    <path d="M0 180 Q360 164 720 184 T1440 178 L1440 360 L0 360Z" fill="#7cb342" stroke="#2b1b12" stroke-width="3"/>
-    <path d="M0 180 Q360 164 720 184 T1440 178 L1440 360 L0 360Z" fill="url(#paddy)"/>
-    <g class="bull">
-      <g class="bull-legs" stroke="#2b1b12" stroke-width="7" stroke-linecap="round">
-        <line class="bl1" x1="60" y1="92" x2="56" y2="132"/><line class="bl2" x1="82" y1="96" x2="86" y2="134"/>
-        <line class="bl1" x1="128" y1="96" x2="124" y2="134"/><line class="bl2" x1="148" y1="92" x2="152" y2="132"/>
-      </g>
-      <path d="M32 66 Q14 80 20 112" stroke="#2b1b12" stroke-width="3.5" fill="none"/>
-      <ellipse cx="102" cy="72" rx="72" ry="34" fill="#f3ecdc" stroke="#2b1b12" stroke-width="4"/>
-      <path d="M122 42 Q134 22 150 42" fill="#f3ecdc" stroke="#2b1b12" stroke-width="4"/>
-      <path d="M46 46 Q102 22 156 46 L152 96 Q102 112 52 96Z" fill="#d62839" stroke="#2b1b12" stroke-width="3.5" stroke-linejoin="round"/>
-      <path d="M50 62 Q102 42 154 62" stroke="#f6b81a" stroke-width="7" fill="none"/>
-      <path d="M51 82 Q102 64 153 82" stroke="#2e7d32" stroke-width="7" fill="none"/>
-      <g fill="#fff" stroke="#2b1b12" stroke-width="1.5"><circle cx="76" cy="72" r="4"/><circle cx="102" cy="68" r="4"/><circle cx="128" cy="72" r="4"/></g>
-      <ellipse cx="182" cy="66" rx="22" ry="17" fill="#f3ecdc" stroke="#2b1b12" stroke-width="4"/>
-      <path d="M174 52 Q166 28 178 18" stroke="#d62839" stroke-width="7" fill="none" stroke-linecap="round"/>
-      <path d="M190 52 Q198 28 188 18" stroke="#1e88e5" stroke-width="7" fill="none" stroke-linecap="round"/>
-      <circle cx="188" cy="62" r="3" fill="#2b1b12"/>
-      <g fill="#ff8c1a" stroke="#b85400" stroke-width="1.2"><circle cx="164" cy="80" r="5"/><circle cx="172" cy="86" r="5"/><circle cx="182" cy="88" r="5"/><circle cx="192" cy="84" r="5"/></g>
-    </g>
-  </svg>
-
-  <svg class="palm-big left" viewBox="0 0 200 420" aria-hidden="true"><use href="#palm"/></svg>
-  <svg class="palm-big right" viewBox="0 0 200 420" aria-hidden="true"><use href="#palm"/></svg>
-  <svg class="ropes" id="ropes" aria-hidden="true"></svg>
+  <img class="hero-banana l" src="assets/art/banana.svg" alt=""><img class="hero-banana r" src="assets/art/banana.svg" alt="">
 
   <div class="banner" id="banner">
-    <span class="grommet g1"></span><span class="grommet g2"></span><span class="grommet g3"></span><span class="grommet g4"></span>
-    <div class="b-top">శుభ స్వాగతం &nbsp;✦&nbsp; సుస్వాగతం</div>
+    <p class="b-top">శుభ స్వాగతం, సుస్వాగతం</p>
     <h1 class="b-title">కోనసీమకు స్వాగతం!</h1>
-    <div class="b-ribbon"><span>SANKRANTI 2027 &nbsp;|&nbsp; OUR GANG LANDS ON 13 JANUARY</span></div>
+    <p class="b-when">Sankranti 2027. Our gang lands on <b>13 January</b>.</p>
     <div class="b-heroes" id="bHeroes"></div>
-    <div class="b-burst" id="burst">
-      <small>ఇంకా</small>
-      <b id="cdD">00</b>
-      <small>రోజులే!</small>
-      <i id="cdHMS">00:00:00</i>
-    </div>
-    <div class="b-supporters">
-      <span class="b-label">శుభాకాంక్షలతో</span>
-      <div class="sup-row" id="supporters"></div>
-    </div>
-    <div class="b-sponsor"><div class="marquee"><span id="sponsorText"></span><span aria-hidden="true" id="sponsorText2"></span></div></div>
   </div>
 
-  <div class="stage-row">
-    <button class="sign sign-left" id="partyBtn"><span>TEENMAAR</span><small>press to play the song</small></button>
-    <div class="stage-box">
-      <div class="spot s1" aria-hidden="true"></div><div class="spot s2" aria-hidden="true"></div>
+  <div class="yard">
+    <div class="pot" id="countdown">
+      <img src="assets/art/pot.svg" alt="">
+      <div class="pot-text"><small>ఇంకా</small><b id="cdD">00</b><small>రోజులే!</small></div>
+      <span class="pot-clock" id="cdHMS">00:00:00</span>
+    </div>
+    <div class="arugu">
       <div class="stage" id="stage" aria-label="The gang, dancing"></div>
-      <div class="platform" aria-hidden="true"><div class="garland"></div></div>
+      <div class="arugu-face">
+        <button class="btn" id="partyBtn"><span>Teenmaar</span><small>press to play the song</small></button>
+        <button class="btn green" id="bonkBtn"><span>Cheraku Debba</span><small>sugarcane attack</small></button>
+      </div>
     </div>
-    <button class="sign sign-right" id="bonkBtn"><span>CHERAKU DEBBA</span><small>sugarcane attack</small></button>
+    <img class="hero-bull" src="assets/art/gangireddu.svg" alt="A decorated gangireddu bull, nodding">
   </div>
+  <div class="petals" id="petals" aria-hidden="true"></div>
 </header>
+<div class="b-sponsor"><div class="marquee"><span id="sponsorText"></span><span aria-hidden="true" id="sponsorText2"></span></div></div>
+<div class="band" aria-hidden="true"></div>
 
-<!-- ================= THE GANG: under the festival pandal ================= -->
+<!-- ================= THE GANG: grand entries under the festival pandal ================= -->
 <section id="gang" class="pandal">
   <div class="pandal-valance" aria-hidden="true"></div>
-  <span class="marigold ml" aria-hidden="true"></span><span class="marigold mr" aria-hidden="true"></span>
-  <div class="pandal-inner">
-    <h2 class="pandal-title"><span class="te">అతిథుల జాబితా</span><span class="en">GUEST LIST <small>(and their crimes)</small></span></h2>
-    <p class="pandal-sub">Written by the host. Not legally binding. Ammamma has a copy.</p>
+  <div class="wrap">
+    <div class="head light">
+      <h2><span class="te">అతిథుల జాబితా</span><span class="en">Guest list, and their crimes</span></h2>
+      <p>Everyone arrives on their own prabha, like Kanuma in Konaseema. Written by the host. Ammamma has a copy.</p>
+    </div>
     <div id="entries"></div>
   </div>
 </section>
+<div class="band" aria-hidden="true"></div>
 
 <!-- ================= ARRIVALS: railway station ================= -->
 <section id="arrivals" class="station">
@@ -214,15 +150,16 @@
       <div id="ledRows"></div>
       <div class="led-scroll"><span id="ledScroll"></span></div>
     </div>
-
   </div>
 </section>
-
+<div class="band" aria-hidden="true"></div>
 
 <!-- ================= PLAN: palm leaf manuscript ================= -->
 <section id="plan" class="tala">
-  <h2 class="tala-title"><span class="te">ప్రయాణ ప్రణాళిక</span><span class="en">THE DAY-WISE PLAN</span></h2>
-  <p class="tala-sub">Written on palm leaf, because Ammamma says paper is for exams. Approved by Ammamma, pending Thathayya.</p>
+  <div class="head">
+    <h2><span class="te">ప్రయాణ ప్రణాళిక</span><span class="en">The day-wise plan</span></h2>
+    <p>Written on palm leaf, because Ammamma says paper is for exams. Approved by Ammamma, pending Thathayya.</p>
+  </div>
   <div class="tala-book">
     <div class="tala-cover top" aria-hidden="true"></div>
     <span class="tala-thread t1" aria-hidden="true"></span><span class="tala-thread t2" aria-hidden="true"></span>
@@ -232,101 +169,115 @@
   <p class="tala-foot">Festival dates as per the 2027 calendar: Bhogi 14, Sankranti 15, Kanuma 16. Ammamma's panchangam has the final word.</p>
 </section>
 
-<!-- ================= KODI PANDEM: painted mud wall ================= -->
-<section id="pandem" class="mudwall">
-  <h2 class="wall-title"><span class="te">కోడి పందాలు</span><span class="en">KODI PANDEM ARENA</span></h2>
-  <p class="wall-sub">No real roosters harmed. Only egos. Pick two of the gang, they become roosters, destiny decides.</p>
+<div class="band" aria-hidden="true"></div>
 
+<!-- ================= KODI PANDEM: the ground behind the village ================= -->
+<section id="pandem" class="mudwall">
+  <div class="head">
+    <h2><span class="te">కోడి పందాలు</span><span class="en">Kodi pandem ground</span></h2>
+    <p>No real roosters harmed. Only egos. Pick two of the gang, they become roosters, destiny decides.</p>
+  </div>
+  <div class="arena">
+    <div class="ring">
+      <div class="corner red" id="cornerRed"></div>
+      <div class="corner blue" id="cornerBlue"></div>
+    </div>
+    <div class="commentary" id="commentary" aria-live="polite">Commentator is ready. Commentator has had three coffees.</div>
+  </div>
   <div class="pandem-layout">
-    <div class="arena-ground">
-      <div class="ring">
-        <div class="corner red" id="cornerRed"></div>
-        <div class="corner blue" id="cornerBlue"></div>
-      </div>
-      <div class="commentary" id="commentary">Commentator is ready. Commentator has had three coffees.</div>
-      <div class="chips" id="chips"></div>
+    <div class="picker">
       <p class="chip-hint">Tap a face for the red corner, then one for the blue corner.</p>
+      <div class="chips" id="chips"></div>
       <div class="pandem-btns">
-        <button class="sign small" id="fightBtn"><span>PANDEM START</span></button>
-        <button class="sign small alt" id="randomBtn"><span>RANDOM MATCH</span></button>
+        <button class="btn" id="fightBtn"><span>Start the pandem</span></button>
+        <button class="btn green" id="randomBtn"><span>Random match</span></button>
       </div>
+      <p class="wall-rule">Real-life rule for the gang: eyes only. Wallets stay in pockets. Bajji bandi gets all your money.</p>
     </div>
     <div class="slate">
-      <h3>Score (chalk)</h3>
+      <h3>Score</h3>
       <ul id="leaderboard"></ul>
-      <button class="chalk-btn" id="resetBoard">wipe board</button>
+      <button class="chalk-btn" id="resetBoard">wipe the slate</button>
     </div>
   </div>
-  <p class="wall-rule">Real-life rule for the gang: eyes only. Wallets stay in pockets. Bajji bandi gets all your money.</p>
 </section>
+<div class="band" aria-hidden="true"></div>
 
-<!-- ================= FOOD: banana leaf ================= -->
-<section id="food" class="mat">
-  <h2 class="mat-title"><span class="te">పిండి వంటలు</span> <span class="en">Eat off the leaf</span></h2>
-  <p class="mat-sub">Tap anything to eat it. Ammamma refills it immediately. That is how it works here.</p>
+<!-- ================= FOOD: banana leaf on a red-oxide floor ================= -->
+<section id="food" class="floor">
+  <div class="floor-muggu tl" data-muggu="static" aria-hidden="true"></div><div class="floor-muggu br" data-muggu="static" aria-hidden="true"></div>
+  <div class="head light">
+    <h2><span class="te">పిండి వంటలు</span><span class="en">Eat off the leaf</span></h2>
+    <p>Tap anything to eat it. Ammamma refills it immediately. That is how it works here.</p>
+  </div>
   <div class="leaf-wrap">
-    <svg class="leaf" viewBox="0 0 1000 520" aria-hidden="true">
-      <path d="M30 300 Q60 120 330 70 Q650 20 960 120 Q990 260 940 380 Q640 500 320 480 Q60 460 30 300Z" fill="#3f9a35" stroke="#1f5a1c" stroke-width="6"/>
-      <path d="M40 300 Q500 250 955 250" stroke="#cfe8a8" stroke-width="7" fill="none"/>
-      <g stroke="#2f7d29" stroke-width="2.5" fill="none" opacity=".8">
-        <path d="M120 292 Q160 180 210 110"/><path d="M220 286 Q270 170 320 80"/><path d="M330 280 Q380 160 430 62"/><path d="M440 276 Q490 150 540 52"/><path d="M550 272 Q600 150 650 54"/><path d="M660 268 Q710 150 760 66"/><path d="M770 262 Q820 160 870 92"/>
-        <path d="M120 306 Q160 390 210 450"/><path d="M220 306 Q270 410 320 476"/><path d="M330 300 Q380 410 430 488"/><path d="M440 296 Q490 410 540 488"/><path d="M550 290 Q600 400 650 478"/><path d="M660 286 Q710 390 760 456"/><path d="M770 280 Q820 370 870 420"/>
-      </g>
-      <path d="M940 120 Q900 160 930 200 Q890 240 950 260" stroke="#1f5a1c" stroke-width="4" fill="none"/>
+    <svg class="vistaraku" viewBox="0 0 1000 520" aria-hidden="true">
+      <defs><linearGradient id="vg" x2="0" y2="1"><stop offset="0" stop-color="#5fae3e"/><stop offset=".5" stop-color="#3f9234"/><stop offset=".52" stop-color="#57a63b"/><stop offset="1" stop-color="#358330"/></linearGradient><clipPath id="vc"><path d="M14 268 Q120 60 420 34 Q720 14 978 58 L988 462 Q720 506 430 486 Q130 468 14 268Z"/></clipPath></defs>
+      <path d="M14 268 Q120 60 420 34 Q720 14 978 58 L988 462 Q720 506 430 486 Q130 468 14 268Z" fill="url(#vg)" stroke="#173f18" stroke-width="5" stroke-linejoin="round"/>
+      <g id="leafVeins" clip-path="url(#vc)" fill="none" stroke="#2c7328" stroke-width="2" opacity=".55"></g>
+      <path d="M14 268 Q400 250 986 262" stroke="#1d4f1c" stroke-width="13" fill="none"/><path d="M14 268 Q400 250 986 262" stroke="#d3e58f" stroke-width="8" fill="none"/>
     </svg>
     <div class="leaf-items" id="leafItems"></div>
   </div>
   <div class="leaf-info">
-    <p class="now-eating" id="nowEating">Nothing eaten yet. Ammamma is watching. Ammamma is disappointed.</p>
-    <div class="nap"><span>nap-o-meter:</span><div class="nap-line"><div id="napFill"></div></div><b id="napLabel">fresh like a tender coconut</b></div>
-    <button class="chalk-btn dark" id="napReset">wash hands, start over</button>
+    <p class="now-eating" id="nowEating" aria-live="polite">Nothing eaten yet. Ammamma is watching. Ammamma is disappointed.</p>
+    <div class="nap"><span>Nap-o-meter</span><div class="nap-line"><div id="napFill"></div></div><b id="napLabel">fresh like a tender coconut</b></div>
+    <button class="chalk-btn" id="napReset">wash hands, start over</button>
   </div>
 </section>
+<div class="band" aria-hidden="true"></div>
 
-<!-- ================= RULES: typed notice on the wall ================= -->
-<section id="rules" class="wall-light">
+<!-- ================= RULES: painted on the house wall ================= -->
+<section id="rules" class="limewall">
   <div class="rules-layout">
-    <div class="notice">
-      <span class="pin"></span>
-      <h2>NOTICE</h2>
-      <p class="notice-sub">To: Revanth, Pradeep, Jagadish, Surendra, Vasanth Kala<br>Re: Rules of the house during Sankranti 2027</p>
+    <div class="wallpaint">
+      <h2><span class="te">ఇంటి నియమాలు</span><span class="en">Rules of the house</span></h2>
+      <p class="notice-sub">To: Revanth, Pradeep, Jagadish, Surendra, Vasanth Kala</p>
       <ol id="rulesList"></ol>
-      <p class="notice-sign">By order,<br>Ammamma<br><span>(Chief Executive, Kitchen)</span></p>
-      <div class="stamp">AMMAMMA<br>APPROVED</div>
+      <p class="notice-sign">By order, <b>Ammamma</b><br><span>Chief Executive, Kitchen</span></p>
+      <div class="stamp">Ammamma<br>approved</div>
     </div>
 
     <div class="side-col">
       <div class="aunty-box">
-        <div class="aunty">
-          <svg viewBox="0 0 120 120" aria-hidden="true">
-            <circle cx="60" cy="38" r="26" fill="#3b2a20" stroke="#2b1b12" stroke-width="3"/>
-            <circle cx="60" cy="62" r="34" fill="#c58a5e" stroke="#2b1b12" stroke-width="3.5"/>
-            <circle cx="60" cy="44" r="5" fill="#d62839"/>
-            <circle cx="47" cy="60" r="3.5" fill="#2b1b12"/><circle cx="73" cy="60" r="3.5" fill="#2b1b12"/>
-            <path d="M44 52 q4 -4 8 0 M68 52 q4 -4 8 0" stroke="#2b1b12" stroke-width="2.5" fill="none"/>
-            <ellipse cx="60" cy="80" rx="8" ry="6" fill="#7a2020" stroke="#2b1b12" stroke-width="2.5"/>
-            <circle cx="27" cy="66" r="5" fill="#ffd23f" stroke="#2b1b12" stroke-width="2"/><circle cx="93" cy="66" r="5" fill="#ffd23f" stroke="#2b1b12" stroke-width="2"/>
-            <path d="M14 118 Q60 92 106 118" fill="#e84a8a" stroke="#2b1b12" stroke-width="3.5"/>
-          </svg>
-          <span class="aunty-name">Pakkinti Aunty</span>
-        </div>
+        <svg class="window" viewBox="0 0 300 240" role="img" aria-label="Pakkinti Aunty at her window">
+          <path d="M6 14 L58 26 V214 L6 230Z M294 14 L242 26 V214 L294 230Z" fill="#23716b" stroke="#2b1b12" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M14 40 L50 47 V112 L14 114Z M14 130 L50 128 V194 L14 204Z M286 40 L250 47 V112 L286 114Z M286 130 L250 128 V194 L286 204Z" fill="#1a5752" stroke="#2b1b12" stroke-width="2.5"/>
+          <rect x="54" y="16" width="192" height="208" fill="#3a1d10" stroke="#2b1b12" stroke-width="4"/>
+          <path d="M72 224 Q80 172 150 170 Q220 172 228 224Z" fill="#b3122e" stroke="#2b1b12" stroke-width="4"/>
+          <path d="M112 176 Q150 214 196 176 L216 224 H160 Z" fill="#f2b01e" stroke="#2b1b12" stroke-width="3"/>
+          <circle cx="150" cy="86" r="44" fill="#241610"/><circle cx="196" cy="74" r="16" fill="#241610"/>
+          <path d="M106 112 Q106 64 150 64 Q194 64 194 112 Q192 160 150 166 Q108 160 106 112Z" fill="#b97a4e" stroke="#2b1b12" stroke-width="4"/>
+          <path d="M106 108 Q112 66 150 64 Q188 66 194 108 Q180 80 150 74 Q120 80 106 108Z" fill="#241610"/>
+          <circle cx="150" cy="96" r="6" fill="#b3122e"/>
+          <path d="M122 102 q9 -8 18 -1 M160 101 q9 -7 18 1" stroke="#2b1b12" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <ellipse cx="131" cy="112" rx="5" ry="6" fill="#2b1b12"/><ellipse cx="169" cy="112" rx="5" ry="6" fill="#2b1b12"/>
+          <path d="M150 112 Q144 126 152 128" stroke="#2b1b12" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="142" cy="127" r="3.4" fill="#f2b01e" stroke="#2b1b12" stroke-width="1.5"/>
+          <path d="M134 142 Q150 136 166 142 Q150 158 134 142Z" fill="#7a1f1f" stroke="#2b1b12" stroke-width="3"/>
+          <circle cx="104" cy="128" r="7" fill="#f2b01e" stroke="#2b1b12" stroke-width="2.5"/><circle cx="196" cy="128" r="7" fill="#f2b01e" stroke="#2b1b12" stroke-width="2.5"/>
+          <g fill="#f07a13" stroke="#a94a05"><circle cx="196" cy="58" r="7"/><circle cx="207" cy="66" r="7"/><circle cx="210" cy="79" r="7"/></g>
+          <path d="M84 18 V222 M216 18 V222" stroke="#2b1b12" stroke-width="8"/><path d="M84 18 V222 M216 18 V222" stroke="#5a6b6a" stroke-width="4"/>
+          <rect x="44" y="6" width="212" height="16" fill="#2b8a83" stroke="#2b1b12" stroke-width="4"/><rect x="38" y="218" width="224" height="16" fill="#2b8a83" stroke="#2b1b12" stroke-width="4"/>
+        </svg>
         <div class="talk">
+          <span class="aunty-name">Pakkinti Aunty, 6:00 AM, window seat</span>
           <div class="bub aunty-bub">Pelli eppudu, babu?</div>
-          <div class="bub you-bub" id="excuseOut">...</div>
-          <button class="chalk-btn dark" id="excuseBtn">reply to aunty</button>
+          <div class="bub you-bub" id="excuseOut" aria-live="polite">...</div>
+          <button class="btn small" id="excuseBtn"><span>Reply to aunty</span></button>
         </div>
       </div>
 
-      <div class="chit">
-        <h3>pack this, ra</h3>
+      <div class="slate palaka">
+        <h3>Pack this, ra</h3>
         <ul id="packList"></ul>
       </div>
     </div>
   </div>
 </section>
+<div class="band" aria-hidden="true"></div>
 
 <!-- ================= MISSING CASE: newspaper warning ================= -->
-<section id="missing" class="newsprint">
+<section id="missing" class="charpai">
   <div class="paper">
     <div class="np-mast">
       <span class="np-meta">Yanam edition &nbsp;|&nbsp; 13 January 2027 &nbsp;|&nbsp; Price: 1 ariselu</span>
@@ -351,12 +302,20 @@
 </section>
 
 <footer class="footer" id="footer">
-  <p class="f-te">సంక్రాంతి శుభాకాంక్షలు!</p>
-  <p>See you on the 13th. Bring an empty stomach and a full power bank.</p>
+  <div class="f-sky">
+    <h2 class="f-te">సంక్రాంతి శుభాకాంక్షలు!</h2>
+    <p>See you on the 13th. Bring an empty stomach and a full power bank.</p>
+    <p class="b-label">శుభాకాంక్షలతో, your well-wishers</p>
+    <div class="sup-row" id="supporters"></div>
+  </div>
+  <div class="f-yard" aria-hidden="true">
+    <div class="f-muggu"><div class="muggu" data-muggu></div></div>
+    <img class="f-gobbi" src="assets/art/gobbemma.svg" alt="">
+    <img class="f-fire" src="assets/art/bonfire.svg" alt="">
+    <img class="f-haridasu" src="assets/art/haridasu.svg" alt="">
+  </div>
 </footer>
 
-
-<div class="petals" id="petals" aria-hidden="true"></div>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>

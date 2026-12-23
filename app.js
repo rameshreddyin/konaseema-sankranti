@@ -16,7 +16,7 @@ const FRIENDS = [
   {
     id: "revanth", name: "Revanth", te: "రేవంత్", banner: "YUVA SAMRAT",
     seen: "asking for coffee at Tenali station, 2nd cup", wearing: "white shirt, pancha, a sugarcane over the shoulder",
-    from: "Tenali", color: "#ff3d6e", fans: "Tenali Filter Coffee Fans Association", entry: "Enters swinging a sugarcane. Clear the road.",
+    from: "Tenali", color: "#a3142c", fans: "Tenali Filter Coffee Fans Association", entry: "Enters swinging a sugarcane. Clear the road.",
     skin: "#8d5a3b", prop: "sugarcane", dance: "a",
     outfit: { top: "shirt", topColor: "#fbfbf7", sleeve: "long", bottom: "pancha", bottomColor: "#fffdf4" },
     scribble: "hair has its own pincode",
@@ -26,7 +26,7 @@ const FRIENDS = [
   {
     id: "pradeep", name: "Pradeep", te: "ప్రదీప్", banner: "SELFIE STAR",
     seen: "taking a selfie with the train. Not boarding it.", wearing: "blue hoodie, kite, front camera ON",
-    from: "Tenali", color: "#2f9be0", fans: "Tenali Front Camera Youth Wing", entry: "Enters in slow motion. Phone first, face second.",
+    from: "Tenali", color: "#1c4a75", fans: "Tenali Front Camera Youth Wing", entry: "Enters in slow motion. Phone first, face second.",
     skin: "#a8714f", prop: "kite", dance: "b",
     outfit: { top: "hoodie", topColor: "#bcdcf2", sleeve: "long", bottom: "jeans", bottomColor: "#3d5a99" },
     scribble: "front camera ON since 2016",
@@ -36,7 +36,7 @@ const FRIENDS = [
   {
     id: "jagadish", name: "Jagadish", te: "జగదీష్", banner: "DILLI DHURANDHAR",
     seen: "checking the AQI app in Delhi", wearing: "a jacket. In January. In Andhra.",
-    from: "Delhi", color: "#7b4dd6", fans: "Karol Bagh Telugu Sangham (2 members)", entry: "Enters wearing a jacket. In 29°C. Respect.",
+    from: "Delhi", color: "#54276a", fans: "Karol Bagh Telugu Sangham (2 members)", entry: "Enters wearing a jacket. In 29°C. Respect.",
     skin: "#8f5d40", prop: "suitcase", dance: "c",
     outfit: { top: "shirt", pattern: "pat-stripe", topColor: "#27305c", sleeve: "long", bottom: "jeans", bottomColor: "#2a3d6e" },
     scribble: "packed a jacket. for 29°C.",
@@ -46,7 +46,7 @@ const FRIENDS = [
   {
     id: "surendra", name: "Surendra", te: "సురేంద్ర", banner: "SILICON SIMHAM",
     seen: "in a 'quick 5 minute call' since Tuesday", wearing: "black tee, lungi, laptop under the lungi",
-    from: "Bangalore", color: "#18a058", fans: "Silk Board Signal Survivors Club", entry: "Enters on mute, camera off, still on a call.",
+    from: "Bangalore", color: "#1c6236", fans: "Silk Board Signal Survivors Club", entry: "Enters on mute, camera off, still on a call.",
     skin: "#a46f4e", prop: "laptop", dance: "b",
     outfit: { top: "tee", topColor: "#2f2f35", sleeve: "short", bottom: "pancha", bottomColor: "url(#pat-check)" },
     scribble: "laptop hidden in the lungi",
@@ -56,7 +56,7 @@ const FRIENDS = [
   {
     id: "vasanth", name: "Vasanth Kala", te: "వసంత్ కళ", banner: "HYDERABADI HUNGAMA",
     seen: "counting his chicken mukkalu at Hyderabad", wearing: "his own clothes, for once (Jagadish has the rest)",
-    from: "Hyderabad", color: "#ff8a00", fans: "Elle Bey Youth Association, Hyderabad", entry: "Enters checking who is wearing his clothes.",
+    from: "Hyderabad", color: "#a8480c", fans: "Elle Bey Youth Association, Hyderabad", entry: "Enters checking who is wearing his clothes.",
     skin: "#7a4c33", prop: "bag", dance: "a",
     outfit: { top: "jacket", topColor: "#26262b", sleeve: "long", bottom: "jeans", bottomColor: "#34497a" },
     scribble: "counts every mukka on his plate",
@@ -84,7 +84,7 @@ const LED_SCROLL = "*** Prayaanikulaku vignapthi: Godavari Express carrying Vasa
 
 const ITINERARY = [
   {
-    day: "Day 1", date: "Wed, 13 Jan", title: "Landing day", te: "వచ్చేశారు!",
+    day: "Day 1", art: "train", date: "Wed, 13 Jan", title: "Landing day", te: "వచ్చేశారు!",
     stops: [
       { time: "morning", place: "Rajamahendravaram station pickup", note: "Look for the guy with a 'WELCOME GANG' board and a tender coconut. Surendra's bus gets its own pickup.", lol: "Pradeep will want a selfie with the board" },
       { time: "evening", place: "Godavari sunset at Pushkar Ghat", note: "Old Havelock bridge, road-cum-rail bridge, mirchi bajji on the steps.", lol: "Jagadish removes jacket. Finally." },
@@ -93,7 +93,7 @@ const ITINERARY = [
     mission: "survive 'Baga chikkipoyav ra!' from every aunty",
   },
   {
-    day: "Day 2", date: "Thu, 14 Jan", title: "Bhogi", te: "భోగి",
+    day: "Day 2", art: "fire", date: "Thu, 14 Jan", title: "Bhogi", te: "భోగి",
     stops: [
       { time: "4:00 AM", strike: "sleep till 9", place: "Bhogi mantalu (bonfire)", note: "Old stuff goes into the fire. New year, new us.", lol: "Surendra's laptop is NOT old stuff. Probably." },
       { time: "morning", place: "Haridasu & Gangireddulu", note: "Haridasu sings door to door, the decorated bull nods at you. Nod back." },
@@ -103,7 +103,7 @@ const ITINERARY = [
     mission: "be standing at the bonfire by 4:15 AM. photo proof needed.",
   },
   {
-    day: "Day 3", date: "Fri, 15 Jan", title: "Sankranti", te: "సంక్రాంతి",
+    day: "Day 3", art: "pot", date: "Fri, 15 Jan", title: "Sankranti", te: "సంక్రాంతి",
     stops: [
       { time: "early", place: "Muggulu walk", note: "The whole street becomes a rangoli gallery. We judge.", lol: "verdict: everyone wins. we want lunch later." },
       { time: "morning", place: "New clothes + pancha tying class", note: "Bava teaches. YouTube not allowed.", lol: "Jagadish's pancha will last 11 minutes" },
@@ -114,7 +114,7 @@ const ITINERARY = [
     mission: "eat one of everything and still say 'konchem chalu' with a straight face",
   },
   {
-    day: "Day 4", date: "Sat, 16 Jan", title: "Kanuma", te: "కనుమ",
+    day: "Day 4", art: "bull", date: "Sat, 16 Jan", title: "Kanuma", te: "కనుమ",
     stops: [
       { time: "morning", place: "Kanuma cattle puja", note: "Cows and bulls washed, painted and garlanded. Thank the real heroes." },
       { time: "midday", place: "Antarvedi", note: "Lakshmi Narasimha Swamy temple, then the sangamam where the Godavari meets the sea. Lighthouse.", lol: "group photo here. Revanth's hair must fully fit." },
@@ -123,7 +123,7 @@ const ITINERARY = [
     mission: "official group photo at the sangamam",
   },
   {
-    day: "Day 5", date: "Sun, 17 Jan", title: "Backwaters & bye", te: "ముక్కనుమ",
+    day: "Day 5", art: "boat", date: "Sun, 17 Jan", title: "Backwaters & bye", te: "ముక్కనుమ",
     stops: [
       { time: "morning", place: "Dindi backwaters boat ride", note: "Coconut lagoons. Kerala, minus the flight ticket.", lol: "Surendra: 0 bars. Surendra: finally happy." },
       { time: "noon", place: "Ryali temple + Kadiyam nurseries", note: "Jagan Mohini Kesava Swamy temple, then flowers on the way back." },
@@ -134,14 +134,14 @@ const ITINERARY = [
 ];
 
 const FOODS = [
-  { id: "ariselu", name: "Ariselu", x: 15, y: 32, hit: 2, line: "jaggery rice discs fried in ghee. Your dentist's favourite festival." },
-  { id: "sakinalu", name: "Sakinalu", x: 30, y: 20, hit: 1, line: "crunchy rice spirals with sesame. Made in circles, eaten in handfuls." },
-  { id: "pootharekulu", name: "Pootharekulu", x: 47, y: 16, hit: 2, line: "Atreyapuram's paper-thin sweet. Thinner than Surendra's work-from-vacation excuses." },
-  { id: "kajjikayalu", name: "Kajjikayalu", x: 64, y: 18, hit: 2, line: "half-moons stuffed with coconut and jaggery. Tiny suitcases of joy." },
-  { id: "bobbatlu", name: "Bobbatlu", x: 80, y: 28, hit: 3, line: "sweet dal flatbread with a ghee waterfall on top." },
-  { id: "pulihora", name: "Pulihora", x: 24, y: 64, hit: 2, line: "tamarind rice, peanuts, curry leaves. Temple-grade tang." },
-  { id: "garelu", name: "Garelu", x: 72, y: 66, hit: 2, line: "crispy vadas with a hole so you can see the next one coming." },
-  { id: "kodikura", name: "Kodi Kura", x: 86, y: 54, hit: 3, line: "Kanuma special chicken curry. Pairs with garelu and a long nap." },
+  { id: "ariselu", m: [33, 20.5], name: "Ariselu", x: 19, y: 33, hit: 2, line: "jaggery rice discs fried in ghee. Your dentist's favourite festival." },
+  { id: "sakinalu", m: [68, 20.5], name: "Sakinalu", x: 33, y: 27, hit: 1, line: "crunchy rice spirals with sesame. Made in circles, eaten in handfuls." },
+  { id: "pootharekulu", m: [27, 37], name: "Pootharekulu", x: 50, y: 24, hit: 2, line: "Atreyapuram's paper-thin sweet. Thinner than Surendra's work-from-vacation excuses." },
+  { id: "kajjikayalu", m: [73, 37], name: "Kajjikayalu", x: 67, y: 24, hit: 2, line: "half-moons stuffed with coconut and jaggery. Tiny suitcases of joy." },
+  { id: "bobbatlu", m: [27, 69], name: "Bobbatlu", x: 84, y: 28, hit: 3, line: "sweet dal flatbread with a ghee waterfall on top." },
+  { id: "pulihora", m: [73, 69], name: "Pulihora", x: 28, y: 70, hit: 2, line: "tamarind rice, peanuts, curry leaves. Temple-grade tang." },
+  { id: "garelu", m: [27, 85], name: "Garelu", x: 71, y: 73, hit: 2, line: "crispy vadas with a hole so you can see the next one coming." },
+  { id: "kodikura", m: [73, 85], name: "Kodi Kura", x: 88, y: 72, hit: 3, line: "Kanuma special chicken curry. Pairs with garelu and a long nap." },
 ];
 const NAP_LEVELS = [[0, "fresh like a tender coconut"], [15, "slightly round"], [35, "lungi loosened"], [55, "talking only in burps"], [75, "horizontal on the charpai"], [95, "see you at Kanuma"]];
 const REFILL = ["Ammamma refilled it before you finished chewing.", "'Inkoti tinu ra' (have one more). Refilled.", "You blinked. It's back on the leaf.", "Ammamma saw your plate empty. Unacceptable. Refilled."];
@@ -288,7 +288,7 @@ const Sound = {
 
 /* ======================= THE SONG (local audio file) ======================= */
 
-let partyOn = false, petalTimer = null, shoutTimer = null;
+let partyOn = false, heroVisible = true, petalTimer = null, shoutTimer = null;
 
 const Song = {
   el: null, missing: false, userStopped: false,
@@ -317,7 +317,7 @@ function startFallback() { Sound.startBeat(); setParty(true); }
 const soundBtn = $("#soundToggle");
 function setSound(on) {
   Sound.on = on;
-  soundBtn.textContent = on ? "sound on" : "sound off";
+  $("span", soundBtn).textContent = on ? "Sound on" : "Sound off";
   soundBtn.setAttribute("aria-pressed", String(on));
   if (Song.el) Song.el.muted = !on;
   updateSign();
@@ -418,31 +418,58 @@ function doodleSVG(f, dance = f.dance) {
         ${limb("M100 138 L100 162", S, 14)}
         <path d="${torsoD}" fill="${topFill}" stroke="${INK}" stroke-width="3.5" stroke-linejoin="round"/>${deco}
       </g>
-      <g class="head"><image href="${face(f.id)}" x="34" y="-12" width="132" height="166" preserveAspectRatio="xMidYMax meet" filter="url(#sticker)"/></g>
       <g class="armR" filter="url(#wobble)">${limb(aR, S, 10)}${limb(sR, topFill, 17)}${propSVG(f.prop)}${hand(146, 229)}</g>
+      <g class="head"><image href="${face(f.id)}" x="34" y="-12" width="132" height="166" preserveAspectRatio="xMidYMax meet" filter="url(#sticker)"/></g>
     </g>
   </svg>`;
 }
 
+// a proper fighting kodi: sickle tail, layered wing, gold hackles, and a friend's face
 function roosterSVG(f) {
-  const body = { revanth: "#f1f1ea", pradeep: "#7ab8e0", jagadish: "#4b4f8f", surendra: "#3a3a3a", vasanth: "#c86a2a" }[f.id];
+  const [body, dark, wing] = { revanth: ["#f3eee2", "#d5cbb4", "#b9552a"], pradeep: ["#5f93b8", "#3f6f94", "#1f4e79"], jagadish: ["#5a4a86", "#40336a", "#c9862b"], surendra: ["#3b3634", "#241f1e", "#1f6b3a"], vasanth: ["#c0602a", "#96441a", "#6d2412"] }[f.id];
+  const st = `stroke="${INK}" stroke-width="3" stroke-linejoin="round"`;
+  const tail = [[2, 128, "#7a2412"], [-10, 92, "#123f2a"], [-4, 54, "#1b5e3a"], [18, 20, "#102f45"], [50, 0, "#1b5e3a"], [82, 6, "#b9552a"]]
+    .map(([x, y, c]) => `<path d="M96 150 Q${x * 0.35 + 50} ${y - 6} ${x} ${y + 26} Q${x - 4} ${y + 2} ${x + 14} ${y - 6} Q${x * 0.5 + 72} ${y + 4} 112 128Z" fill="${c}" ${st}/>`).join("");
+  const wings = [[0, wing], [13, dark], [26, wing], [39, dark]].map(([o, c]) => `<path d="M${152 - o * 0.5} ${126 + o * 0.9} Q${104 - o} ${118 + o} ${66 + o * 0.5} ${152 + o * 0.7} Q${104} ${166 + o * 0.6} ${150 - o * 0.5} ${146 + o * 0.6}Z" fill="${c}" ${st}/>`).join("");
+  const hackle = Array.from({ length: 9 }, (_, i) => { const t = i / 8, x = 140 + t * 62, y = 128 + Math.sin(Math.PI * t) * 26; return `<path d="M${148 + t * 46} 84 Q${x - 9} ${y - 18} ${x} ${y} Q${x + 10} ${y - 18} ${156 + t * 42} 84Z" fill="${i % 2 ? "#f2b01e" : "#d9822a"}" ${st}/>`; }).join("");
+  const leg = (x) => `<path d="M${x} 194 L${x + 2} 226" stroke="${INK}" stroke-width="10" stroke-linecap="round"/><path d="M${x} 194 L${x + 2} 226" stroke="#e6a92c" stroke-width="5" stroke-linecap="round"/><path d="M${x - 12} 232 L${x + 2} 226 L${x + 18} 233 M${x + 2} 226 L${x + 5} 236 M${x} 212 L${x - 10} 208" stroke="${INK}" stroke-width="4.5" fill="none" stroke-linecap="round"/>`;
   return `<svg class="rooster" viewBox="0 0 240 240" role="img" aria-label="${f.name} as a rooster">
-    <g class="r-tail" stroke="${INK}" stroke-width="3" stroke-linejoin="round">
-      <path d="M78 128 Q20 70 34 18 Q58 74 96 106Z" fill="#1b5e20"/>
-      <path d="M74 136 Q6 110 6 58 Q44 104 92 118Z" fill="#0d3b66"/>
-      <path d="M78 146 Q24 150 12 112 Q52 136 92 132Z" fill="#e85d04"/>
-    </g>
-    <g stroke="${INK}" stroke-width="4" stroke-linecap="round" fill="none"><path d="M110 186 L102 224 L88 230 M102 224 L112 232"/><path d="M140 186 L148 224 L136 232 M148 224 L162 230"/></g>
-    <path d="M60 132 Q66 74 140 96 Q204 112 192 162 Q178 202 122 200 Q64 194 60 132Z" fill="${body}" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M92 136 Q130 112 164 140 Q144 178 100 168Z" fill="#00000022" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M146 118 L152 76 L162 104 L172 70 L180 102 L194 74 L198 112 Q182 134 146 124Z" fill="#ff9f1c" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
+    <g class="r-tail">${tail}</g>${leg(118)}${leg(146)}
+    <path d="M78 150 Q84 96 146 96 Q206 104 200 150 Q190 204 134 204 Q88 200 78 150Z" fill="${body}" ${st}/>
+    <path d="M112 200 Q150 200 184 172 Q166 204 134 204Z" fill="${dark}"/>${wings}${hackle}
     <g class="r-head">
-      <path d="M156 32 Q156 8 168 22 Q174 -2 184 20 Q196 0 200 24 Q210 12 208 36Z" fill="#e63946" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
-      <image href="${face(f.id)}" x="140" y="20" width="76" height="96" preserveAspectRatio="xMidYMax meet" filter="url(#sticker)"/>
-      <path d="M212 62 L238 70 L212 80Z" fill="#ffb703" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
-      <path d="M192 112 Q198 136 186 134 Q176 130 184 112Z" fill="#e63946" stroke="${INK}" stroke-width="3"/>
+      <path d="M150 34 Q146 8 162 16 Q166 -8 178 12 Q190 -10 196 14 Q210 4 208 38Z" fill="#c8202f" ${st}/>
+      <image href="${face(f.id)}" x="136" y="16" width="82" height="104" preserveAspectRatio="xMidYMax meet" filter="url(#sticker)"/>
+      <path d="M210 62 L236 71 L211 82Z" fill="#f2b01e" ${st}/>
+      <path d="M190 112 Q200 138 187 138 Q175 134 181 112Z" fill="#c8202f" ${st}/>
     </g>
   </svg>`;
+}
+
+/* ======================= MUGGU (rangoli that draws itself) ======================= */
+
+function mugguSVG() {
+  const ring = (n, fn) => Array.from({ length: n }, (_, i) => `<g transform="rotate(${(i * 360) / n})">${fn(i)}</g>`).join("");
+  const ln = (d, w = 4) => `<path class="ln" pathLength="1" d="${d}" stroke-width="${w}"/>`;
+  const petal = (r0, r1, w) => `M0 ${-r0} C${w} ${-(r0 + (r1 - r0) * 0.3)} ${w} ${-(r0 + (r1 - r0) * 0.7)} 0 ${-r1} C${-w} ${-(r0 + (r1 - r0) * 0.7)} ${-w} ${-(r0 + (r1 - r0) * 0.3)} 0 ${-r0}Z`;
+  const pow = (d, c) => `<path class="powder" d="${d}" fill="${c}"/>`;
+  const dot = (y, r = 5, x = 0) => `<circle class="dot" cx="${x}" cy="${y}" r="${r}"/>`;
+  return `<svg viewBox="-300 -300 600 600" fill="none" stroke="#fffaf0" stroke-linecap="round" stroke-linejoin="round">
+    ${ring(8, (i) => pow(petal(120, 214, 40), i % 2 ? "#d6336c" : "#f2b01e"))}${ring(8, () => pow(petal(14, 76, 24), "#e8590c"))}
+    ${ring(8, () => ln(petal(14, 76, 24)) + ln(petal(30, 64, 9), 2.5))}
+    <circle class="ln" pathLength="1" r="88" stroke-width="4"/><circle class="ln" pathLength="1" r="100" stroke-width="3"/>
+    ${ring(16, () => ln("M-19 -100 Q0 -136 19 -100", 3.5) + dot(-108, 3.5))}
+    ${ring(8, () => ln(petal(120, 214, 40), 4.5) + ln(petal(140, 196, 20), 2.6) + dot(-168, 6))}
+    ${ring(8, () => `<g transform="rotate(22.5)">${ln("M0 -138 C34 -176 30 -214 0 -226 C-30 -214 -34 -176 0 -138Z M0 -226 C16 -240 16 -256 0 -268 C-16 -256 -16 -240 0 -226Z", 3.5)}${dot(-196, 5)}${dot(-282, 5)}</g>`)}
+    ${ring(8, () => ln("M-60 -232 Q-34 -276 0 -238 Q34 -276 60 -232", 3.5) + dot(-256, 5) + dot(-228, 3.5, 24) + dot(-228, 3.5, -24))}
+  </svg>`;
+}
+function buildMuggu() {
+  $$("[data-muggu]").forEach((el) => { el.innerHTML = mugguSVG(); });
+  const live = $$('[data-muggu=""]');
+  if (reduceMotion || !("IntersectionObserver" in window)) return live.forEach((el) => el.classList.add("drawn"));
+  const io = new IntersectionObserver((l) => l.forEach((e) => { if (e.isIntersecting) { io.unobserve(e.target); e.target.classList.add("drawn"); } }), { threshold: 0.2 });
+  live.forEach((el) => io.observe(el));
 }
 
 function supporterSVG(kind) {
@@ -465,7 +492,7 @@ function buildHero() {
   stage.innerHTML = order.map((f) => `
     <div class="slot" data-id="${f.id}">
       <div class="fall">${doodleSVG(f)}</div>
-      <span class="tag"><small>${f.banner}</small><b>${f.name.toUpperCase()}</b></span>
+      <span class="tag">${f.name.split(" ")[0]}</span>
     </div>`).join("");
   $$(".slot", stage).forEach((slot) => slot.addEventListener("click", () => say(slot, pick([byId(slot.dataset.id).quote, "Happy Sankranti!", "Pindi vantalu ekkada?", "Kokkorokko!"]), 1800)));
 
@@ -478,13 +505,6 @@ function buildHero() {
   $("#sponsorText").textContent = SPONSORS;
   $("#sponsorText2").textContent = SPONSORS;
 
-  const g = $(".far-palms");
-  let html = "";
-  for (let x = -40, i = 0; x < 1480; x += 70 + ((i * 37) % 50), i++) {
-    const h = 130 + ((i * 53) % 60);
-    html += `<use href="#palm" x="${x}" y="${135 - h}" width="${h * 0.48}" height="${h}"/>`;
-  }
-  g.innerHTML = html;
 }
 
 function say(slot, text, ms = 1500) {
@@ -496,37 +516,15 @@ function say(slot, text, ms = 1500) {
   setTimeout(() => b.remove(), ms);
 }
 
-function drawRopes() {
-  const svg = $("#ropes"), scene = $(".scene").getBoundingClientRect(), b = $("#banner").getBoundingClientRect();
-  const L = $(".palm-big.left").getBoundingClientRect(), R = $(".palm-big.right").getBoundingClientRect();
-  const lx = L.left + L.width * 0.5 - scene.left, rx = R.left + R.width * 0.5 - scene.left;
-  const ly = L.top + L.height * 0.36 - scene.top, ry = R.top + R.height * 0.36 - scene.top;
-  const bt = b.top - scene.top + 14, bb = b.bottom - scene.top - 14, bl = b.left - scene.left + 14, br = b.right - scene.left - 14;
-  const rope = (x1, y1, x2, y2) => {
-    const mx = (x1 + x2) / 2, my = Math.max(y1, y2) + 18;
-    const d = `M${x1} ${y1} Q${mx} ${my} ${x2} ${y2}`;
-    return `<path d="${d}" stroke="#5a3d1e" stroke-width="5" fill="none" stroke-linecap="round"/><path d="${d}" stroke="#c9a26b" stroke-width="2.5" fill="none" stroke-dasharray="5 3"/>`;
-  };
-  svg.innerHTML = rope(bl, bt, lx, ly) + rope(bl, bb, lx, ly + 60) + rope(br, bt, rx, ry) + rope(br, bb, rx, ry + 60);
-}
-
 function startCountdown() {
   const tick = () => {
     const diff = ARRIVAL - new Date();
-    if (diff <= 0) { $("#cdD").textContent = "0"; $("#cdHMS").textContent = "THEY ARE HERE"; return; }
+    if (diff <= 0) { $("#cdD").textContent = "0"; $("#cdHMS").textContent = "they are here"; return; }
     const d = Math.floor(diff / 864e5), h = Math.floor(diff / 36e5) % 24, m = Math.floor(diff / 6e4) % 60, s = Math.floor(diff / 1e3) % 60;
     $("#cdD").textContent = d;
     $("#cdHMS").textContent = [h, m, s].map((n) => String(n).padStart(2, "0")).join(":");
   };
   tick(); setInterval(tick, 1000);
-}
-
-function sunChatter() {
-  const sun = $(".sun-wrap");
-  const lines = ["Moving into Makara rasi today. Housewarming, everyone!", "I'm the reason for the season. Literally.", "Jagadish, this is my winter mode.", "Kites, please stop poking me."];
-  let i = 0;
-  const show = () => { $(".sun-bubble", sun).textContent = lines[i++ % lines.length]; sun.classList.add("talk"); setTimeout(() => sun.classList.remove("talk"), 4200); };
-  setTimeout(show, 2500); setInterval(show, 14000);
 }
 
 /* ======================= PARTY (song + dance) ======================= */
@@ -539,14 +537,14 @@ function setParty(on) {
   updateSign();
   clearInterval(petalTimer); clearInterval(shoutTimer);
   if (on) {
-    petalTimer = setInterval(spawnPetal, 140);
+    petalTimer = setInterval(() => heroVisible && spawnPetal(), 320);
     shoutTimer = setInterval(() => { const s = pick($$(".slot", stage)); say(s, pick(PARTY_SHOUTS), 1200); }, 1600);
   } else {
     Sound.stopBeat();
   }
 }
 function updateSign() {
-  $("#partyBtn span").textContent = partyOn ? "STOP SONG" : "TEENMAAR";
+  $("#partyBtn span").textContent = partyOn ? "Stop the song" : "Teenmaar";
   $("#partyBtn small").textContent = partyOn ? "breathe, gang" : "press to play the song";
 }
 function toggleSong() {
@@ -558,8 +556,8 @@ function toggleSong() {
 function spawnPetal() {
   const p = document.createElement("span");
   p.className = "petal";
-  p.style.left = Math.random() * 100 + "vw";
-  p.style.background = pick(["#ff8c1a", "#ffb300", "#ffd23f", "#ff4f8b", "#d62839"]);
+  p.style.left = Math.random() * 100 + "%";
+  p.style.background = pick(["#f07a13", "#ffb01f", "#ffd65a", "#f07a13", "#b3122e"]);
   p.style.setProperty("--sway", (Math.random() * 160 - 80) + "px");
   p.style.setProperty("--spin", (Math.random() * 720 - 360) + "deg");
   p.style.animationDuration = 3 + Math.random() * 3 + "s";
@@ -632,41 +630,39 @@ function hit(v) {
 
 /* ======================= NOTEBOOK: GANG + PLAN ======================= */
 
-const ARROW = `<svg viewBox="0 0 70 50"><path d="M64 4 Q40 6 26 22 Q16 32 10 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M4 36 L10 45 L19 38" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+// etched line drawings, the way old palm leaf manuscripts have them
+const ETCH = {
+  train: "M6 44 H94 M10 44 V22 H58 V44 M58 28 H78 L88 36 V44 M16 28 H26 V36 H16Z M32 28 H42 V36 H32Z M48 28 H54 M66 28 V18 H72 V28 M69 14 q6 -8 14 -5 q8 -8 14 0 M20 50 a5 5 0 1 0 .1 0 M44 50 a5 5 0 1 0 .1 0 M76 50 a5 5 0 1 0 .1 0 M2 62 H98 M12 62 V67 M32 62 V67 M52 62 V67 M72 62 V67",
+  fire: "M50 6 Q56 22 66 28 Q82 40 74 56 M50 6 Q48 24 36 32 Q20 44 28 56 M50 26 Q58 38 58 46 Q58 54 50 56 Q42 54 42 46 Q42 38 50 26 M16 66 L84 54 M16 54 L84 66 M28 20 v4 M78 16 v4 M20 34 v3",
+  pot: "M30 26 Q14 36 18 50 Q24 66 50 66 Q76 66 82 50 Q86 36 70 26 M32 20 H68 V26 H32Z M22 40 Q50 48 78 40 M22 46 Q50 54 78 46 M36 20 Q34 10 44 12 Q50 4 57 12 Q66 10 64 20 M32 24 Q18 20 12 10 Q26 10 34 18 M68 24 Q82 20 88 10 Q74 10 66 18 M30 57 h.1 M40 60 h.1 M50 61 h.1 M60 60 h.1 M70 57 h.1",
+  bull: "M14 34 Q18 24 40 24 Q50 24 56 16 Q64 16 66 26 L76 22 Q86 22 94 34 Q94 40 86 40 Q76 44 72 52 L70 66 M62 66 L62 54 H34 L32 66 M24 66 L22 50 Q14 44 14 34 Q6 44 10 56 M76 22 Q70 12 76 4 M80 22 Q88 14 86 5 M84 30 h.1 M28 25 V53 M58 20 V53 M28 32 H60 M28 46 H60 M36 39 h.1 M44 39 h.1 M52 39 h.1 M74 32 Q70 42 66 46",
+  boat: "M8 46 Q50 60 92 46 Q86 58 74 60 H26 Q14 58 8 46Z M28 50 V34 Q50 18 72 34 V51 M36 31 V52 M50 26 V54 M64 31 V52 M28 40 H72 M86 50 L96 22 M4 66 q7 -5 14 0 t14 0 t14 0 t14 0 t14 0 t14 0 t8 0 M14 30 V12 M14 12 q-8 -4 -11 3 M14 12 q8 -4 11 3 M14 12 q-5 -8 -9 -6 M14 12 q5 -8 9 -6",
+};
+const etch = (k) => `<svg class="etch" viewBox="0 0 100 70" aria-hidden="true"><path d="${ETCH[k]}"/></svg>`;
 
 function buildNotebook() {
   $("#entries").innerHTML = FRIENDS.map((f, i) => `
-    <div class="guest ${i % 2 ? "rev" : ""}" data-id="${f.id}" style="--fc:${f.color}">
+    <article class="guest ${i % 2 ? "rev" : ""}" data-id="${f.id}" style="--fc:${f.color}">
       <div class="fan-banner">
-        <span class="tape ta"></span><span class="tape tb"></span>
-        <img class="fb-face" src="${face(f.id)}" alt="${f.name}">
+        <div class="fb-fig">
+          <img class="fb-prabha" src="assets/art/prabha.svg" alt="">
+          <div class="fb-man">${doodleSVG(f, i % 2 ? "c" : "a")}</div>
+          <span class="fb-sparks">${Array.from({ length: 10 }, (_, k) => `<i style="--a:${k * 36 + 8}deg"></i>`).join("")}</span>
+        </div>
         <div class="fb-text">
-          <span class="fb-kicker">ఘన స్వాగతం</span>
-          <b class="fb-title">${f.banner}</b>
-          <span class="fb-name">${f.te}<small>${f.name.toUpperCase()}</small></span>
-          <span class="fb-from">${f.from} &rarr; Yanam</span>
+          <p class="fb-kicker">ఘన స్వాగతం</p>
+          <h3 class="fb-name"><span class="te">${f.te}</span><span class="en">${f.name}</span></h3>
+          <p class="fb-title">${f.banner.toLowerCase().replace(/\b[a-z]/g, (c) => c.toUpperCase())}<span class="fb-from">${f.from} to Yanam</span></p>
+          <ul class="fb-lines">${f.lines.map((l) => `<li>${l}</li>`).join("")}</ul>
+          <p class="fb-quote">${f.quote}</p>
+          <dl class="fb-facts"><div><dt>Entry style</dt><dd>${f.entry.replace(/^Enters /, "").replace(/^./, (c) => c.toUpperCase())}</dd></div><div><dt>Known for</dt><dd>${f.scribble.replace(/^./, (c) => c.toUpperCase())}</dd></div></dl>
         </div>
         <div class="fb-fans">శుభాకాంక్షలతో: ${f.fans}</div>
         <span class="fb-flash"></span>
         <span class="fb-smoke"><i></i><i></i><i></i><i></i><i></i><i></i></span>
-        <span class="fb-sparks">${Array.from({ length: 10 }, (_, k) => `<i style="--a:${k * 36 + 8}deg"></i>`).join("")}</span>
-        <span class="fb-stamp">GRAND<br>ENTRY</span>
-        <button class="fb-again" type="button">once more!</button>
+        <button class="fb-again" type="button">Once more!</button>
       </div>
-      <p class="fb-entry"><b>Entry style:</b> ${f.entry}</p>
-      <div class="entry ${i % 2 ? "rev" : ""}">
-        <div class="fig">
-          <div class="scribble">${f.scribble}${ARROW}</div>
-          ${doodleSVG(f, i % 2 ? "c" : "a")}
-          <span class="pencil-shadow"></span>
-        </div>
-        <div class="notes">
-          <h3>${f.name}<span class="te">${f.te}</span></h3>
-          <ul>${f.lines.map((l) => `<li>${l}</li>`).join("")}</ul>
-          <span class="said">"${f.quote}"</span>
-        </div>
-      </div>
-    </div>`).join("");
+    </article>`).join("");
 
   // grand entry: plays once when each guest scrolls in, "once more!" replays it
   const enter = (g) => { g.classList.remove("enter"); void g.offsetWidth; g.classList.add("enter"); Sound.entry(); };
@@ -676,13 +672,14 @@ function buildNotebook() {
     const io = new IntersectionObserver((list) => list.forEach((e) => {
       if (e.isIntersecting) { io.unobserve(e.target); enter(e.target); }
     }), { rootMargin: "0px 0px -35% 0px" });
-    $$(".guest").forEach((g) => io.observe(g)); // the banner itself is clipped while hidden, so watch the whole block
+    $$(".guest").forEach((g) => io.observe(g)); // the banner is clipped while hidden, so watch the whole block
   }
 
   $("#days").innerHTML = ITINERARY.map((d, i) => `
     <article class="leaf" style="--tilt:${i % 2 ? .35 : -.35}deg">
       <span class="hole h1" aria-hidden="true"></span><span class="hole h2" aria-hidden="true"></span>
       <header class="leaf-head">
+        ${etch(d.art)}
         <span class="leaf-te">${d.te}</span>
         <b class="leaf-day">${d.day}</b>
         <span class="leaf-title">${d.title}</span>
@@ -691,9 +688,9 @@ function buildNotebook() {
       <ul class="leaf-stops">${d.stops.map((s) => `
         <li><span class="time">${s.time}</span><span>
           ${s.strike ? `<s>${s.strike}</s> ` : ""}<span class="place">${s.place}</span>. ${s.note}
-          ${s.lol ? `<span class="lol">&larr; ${s.lol}</span>` : ""}
+          ${s.lol ? `<span class="lol">${s.lol}</span>` : ""}
         </span></li>`).join("")}</ul>
-      <span class="leaf-mission">mission: ${d.mission}</span>
+      <span class="leaf-mission">Mission: ${d.mission}</span>
     </article>`).join("");
 }
 
@@ -786,8 +783,8 @@ function buildPandem() {
 }
 function renderCorners() {
   $$(".chip").forEach((c) => { c.classList.toggle("sel-red", c.dataset.id === pandem.red); c.classList.toggle("sel-blue", c.dataset.id === pandem.blue); });
-  const fill = (el, id, label) => (el.innerHTML = id ? `<span class="label">${label}: ${byId(id).name}</span><div class="rooster-wrap">${roosterSVG(byId(id))}</div>` : `<span class="label">${label}: pick someone</span>`);
-  fill($("#cornerRed"), pandem.red, "RED"); fill($("#cornerBlue"), pandem.blue, "BLUE");
+  const fill = (el, id) => (el.innerHTML = id ? `<span class="label">${byId(id).name}</span><div class="rooster-wrap">${roosterSVG(byId(id))}</div>` : `<span class="label">Pick someone</span>`);
+  fill($("#cornerRed"), pandem.red); fill($("#cornerBlue"), pandem.blue);
 }
 function renderScores() {
   const w = loadWins();
@@ -871,9 +868,12 @@ function foodIcon(id) {
 let nap = 0;
 const eaten = {};
 function buildFood() {
+  let veins = "";
+  for (let x = 90; x < 980; x += 26) veins += `<path d="M${x} 262 Q${x + 26} 150 ${x + 52} 24"/><path d="M${x} 264 Q${x + 26} 380 ${x + 52} 500"/>`;
+  $("#leafVeins").innerHTML = veins;
   $("#leafItems").innerHTML =
-    `<svg class="rice" viewBox="0 0 100 70" aria-hidden="true"><path d="M6 60 Q10 14 50 10 Q90 14 94 60Z" fill="#fbfbf4" stroke="${INK}" stroke-width="3"/><ellipse cx="62" cy="30" rx="9" ry="5" fill="#f6c94a" stroke="${INK}" stroke-width="2"/></svg>` +
-    FOODS.map((f) => `<button class="food-item" data-id="${f.id}" style="left:${f.x}%;top:${f.y}%" aria-label="Eat ${f.name}">
+    `<svg class="rice" viewBox="0 0 100 64" aria-hidden="true"><path d="M4 56 Q8 40 22 34 Q30 16 50 14 Q72 14 80 34 Q94 40 96 56 Q50 64 4 56Z" fill="#fffdf6" stroke="${INK}" stroke-width="2.6" stroke-linejoin="round"/><path d="M34 26 Q50 12 68 26 Q62 36 58 32 Q56 44 50 34 Q42 40 34 26Z" fill="#f2b01e" stroke="${INK}" stroke-width="2"/><g stroke="#d8cba8" stroke-width="1.8" stroke-linecap="round"><path d="M24 44l4 -2"/><path d="M32 36l3 3"/><path d="M40 46l4 1"/><path d="M36 28l4 -1"/><path d="M48 38l3 3"/><path d="M58 46l4 -2"/><path d="M66 38l3 3"/><path d="M74 46l4 1"/><path d="M80 40l3 3"/><path d="M18 50l4 1"/><path d="M52 52l4 -1"/><path d="M30 53l4 1"/><path d="M70 54l4 -2"/><path d="M84 52l3 1"/></g></svg>` +
+    FOODS.map((f) => `<button class="food-item" data-id="${f.id}" style="left:${f.x}%;top:${f.y}%;--mx:${f.m[0]}%;--my:${f.m[1]}%" aria-label="Eat ${f.name}">
       <svg class="food-ic" viewBox="0 0 100 100">${foodIcon(f.id)}</svg><span class="cnt"></span><span class="fname">${f.name}</span></button>`).join("");
   $$(".food-item").forEach((el) => el.addEventListener("click", () => {
     const f = FOODS.find((x) => x.id === el.dataset.id);
@@ -922,7 +922,7 @@ function buildRules() {
 
 buildHero();
 startCountdown();
-sunChatter();
+buildMuggu();
 buildNotebook();
 buildStation();
 buildPandem();
@@ -939,21 +939,16 @@ function openGate() {
   Sound.crow();
   gate.classList.add("open");
   document.body.classList.remove("gated");
-  setTimeout(() => gate.remove(), 1600);
+  setTimeout(() => gate.remove(), 2300);
 }
 gate.addEventListener("click", openGate);
 addEventListener("keydown", (e) => { if (gate.isConnected && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openGate(); } });
 
-drawRopes();
-addEventListener("resize", drawRopes);
-document.fonts?.ready.then(drawRopes);
-
 $("#partyBtn").addEventListener("click", toggleSong);
 $("#bonkBtn").addEventListener("click", () => { Sound.init(); bonkRun(); });
 
-let heroVisible = true;
 new IntersectionObserver(([e]) => (heroVisible = e.isIntersecting), { threshold: 0.4 }).observe($("#welcome"));
 if (!reduceMotion) {
-  setTimeout(() => heroVisible && bonkRun(), 4000);
-  setInterval(() => { if (heroVisible && !document.hidden) bonkRun(); }, 25000);
+  setTimeout(() => heroVisible && !gate.isConnected && bonkRun(), 6000);
+  setInterval(() => { if (heroVisible && !gate.isConnected && !document.hidden) bonkRun(); }, 25000);
 }
